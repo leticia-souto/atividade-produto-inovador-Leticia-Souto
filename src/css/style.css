@@ -1,0 +1,103 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{   
+    font-family: "Playfair Display", serif;
+}
+
+h1{
+    font-size: 30px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1.5rem;
+}
+th, td {
+    padding: 0.75rem;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background-color: #f2f2f2;
+    font-weight: bold;
+    
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+
+
+img{
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin-bottom: 1rem; 
+    border-radius: 7px; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+}
+
+.botao-comprar{
+    color: green;
+}
+
+.botao-limpar{
+    color: red;
+}
+
+
+footer p{
+    color: rosybrown;
+}
+
+header h1{
+    color: rgba(69, 10, 10, 0.82);
+}
+
+nav a,
+aside a{
+    text-decoration: none;
+    color: rgb(120, 13, 120);
+    
+}
+
+aside h3,
+aside a,
+nav li{
+    display: flex;
+    justify-content: center;
+    background-color: antiquewhite;
+    
+}
+
+
+.imagens{
+    display: flex;
+    justify-content: center;
+}
+
+section > p{
+    line-height: 1.5;
+}
+
+h2{
+    background-color: antiquewhite;
+}
+
+section{
+    background-color: antiquewhite;
+}
+
+h2 + p{
+    text-indent: 20px;
+}
+
+
+

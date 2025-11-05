@@ -1,11 +1,103 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Lançamento - Bengala cadeira para um</title>
+    <link rel="stylesheet" href="src/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto+Flex:opsz,wght@8..144,100..1000&family=Roboto+Serif:ital,opsz,wght@0,8..144,100..900;1,8..144,100..900&display=swap" rel="stylesheet">
 </head>
+<br>
 <body>
+    <header>
+        <h1>Cadengala, a begala que serve de cadeira</h1>
+
+        <nav>
+            <ul>
+                <li><a href="#hero">O que é?</a> Saiba mais sobre a cadengala.</li>
+                <li><a href="#especificacoes">Especificações</a> desse objeto maravilhoso.</li>
+                <li><a href="#galeria">Galeria</a> de fotos da cadengala.</li>
+                <li><a href="#comprar">Comprar</a> e aproveitar o descanso.</li>
+            </ul>
+        </nav>
+    </header>
+    <br>
+
+    <main>
+        <section id="hero">
+            <h2>Cadengala</h2>
+            <p>
+                A Cadengala é uma bengala utilizada não apenas para o suporte ao andar, mas também quando quiser descançar. É possível transformá-la em um confortável assento para uma pessoa, assim poderá descansar enquanto espera em uma fila cansativa. Além disso, ela não se limita a um modelo, você pode escolher o que preferir, desde as mais simples até as com adornos e cores diversas.
+            </p>
+            <img src="img/produto-hero.png" alt="imagem de um senhor sentado em uma cadengala esperando em uma fila.">
+
+        </section>
+        <br>
+
+        <section id="especificacoes">
+            <h2>Especificações Técnicas</h2>
+            <table border="1"width="500">
+            
+	        <thead>
+                <th>Característica</th>
+		        <th>Detalhe</th>
+                
+            </thead>
+		        
+	        <tbody>
+                <tr>
+		            <td>fácil transporte, não tem peso adicional e o banco fica na lateral sem atrapalhar os movimentos. Ideal para os dias de pegar fila na lotérica, esperar na porta de um show ou até mesmo descansar em uma festa.</td>
+		            <td><img src="img/produto-spec.png" alt="imagem de uma cadengala"></td>            
+	            </tr>
+            </tbody>
+
+        </table>
+        </section>
+        <br>
+
+        <section id="galeria">
+            <h2>Galeria</h2>
+            <article class="imagens">
+                <img src="img/galeria-01.png" alt="imagem de uma senhora segurando um cadengala">
+                <img src="img/galeria-02.png" alt="imagem moça sentada na cadengala esperando em um show.">
+                <img src="img/galeria-03.png" alt="imagem de uma senhora sentada na cadengala observando um quadro">
+            </article>
+            
+        </section>
+        <br>
+    
+
+        <section id="comprar">
+            <h2>Garanta o seu</h2>
+
+            <form action="">
+                <p>
+                    <label for="email_contato">Seu E-mail: </label>
+                    <input type="email" id="email_contato" required>
+                </p>
+            
+                <button type="submit" class="botao-comprar">Comprar Agora</button>
+                <button type="reset" class="botao-limpar">Limpar</button>
+            </form>
+        </section>
+        <br>
+
+        <aside>
+            <h3>Recursos Adicionais</h3>
+            <ul>
+                <li><a href="manuais usuario">Manuais de Usuário</a></li>
+                <li><a href="suporte tecnico">Suporte Técnico</a></li>
+                <li><a href="Garantia">Garantia</a></li>
+            </ul>
+        </aside>
+    </main>
+    <br>
+
+    <footer>
+        <p>© 2025 Bengala Plus. Todos os direitos reservados.</p>
+    </footer>
     
 </body>
 </html>
